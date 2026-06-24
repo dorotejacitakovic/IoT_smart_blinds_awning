@@ -1,0 +1,28 @@
+{
+    "uuid": "temperature-01",
+    "name": "Senzor za temperaturu",
+    "type": "home/sensors/temperature",
+    "network": {
+        "port": 5001,
+        "ssdp_interval": 8,
+        "ssdp_timeout": 20
+    },
+    "specification": {
+        "unit": "°C",
+        "min_value": -20.0,
+        "max_value": 50.0
+    },
+    "state": {
+        "value": 23.5,
+        "battery": 88,
+        "status": "online",
+        "last_updated": "2026-05-05 18:45:01"
+    },
+    "mqtt":{
+        "topic":"home/sensors/temperature/value"
+    },
+    "values_range" :{
+        "max": 40,
+        "min": -15
+    }
+}

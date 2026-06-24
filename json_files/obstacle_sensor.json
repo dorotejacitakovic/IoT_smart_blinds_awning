@@ -1,0 +1,29 @@
+{
+    "uuid":"obstacle-01",
+    "type":"home/sensors/obstacle",
+    "name":"Senzor za prepreke",
+    "network":{
+        "port": 5005,
+        "ssdp_interval": 5,
+        "ssdp_timeout": 12
+
+    },
+    "specification":{
+        "min_range_cm": 2,
+        "max_range_cm": 400
+    },
+    "state":{
+        "detected": false,
+        "distance_cm": 350.5,
+        "status": "online",
+        "battery": 100,
+        "last_detection": "2023-10-27 19:10:22"
+    },
+    "mqtt":{
+        "topic":"home/sensors/obstacle/value"
+    },
+    "values_range" :{
+        "max": 1,
+        "min": 0
+    }
+}

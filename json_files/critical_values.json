@@ -1,0 +1,10 @@
+{
+    "wind": 30,   
+    "light":{
+        "max": 35000,
+        "min": 15
+    },
+    "rain": 65,
+    "temperature": 30,
+    "obstacle": 1
+}

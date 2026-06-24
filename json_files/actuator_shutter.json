@@ -1,0 +1,24 @@
+{
+    "uuid": "actuator-shutter-01",
+    "type": "home/actuators/shutter",
+    "name": "Aktuator roletni",
+    "network": {
+        "port": 6001,
+        "ssdp_interval": 8,
+        "ssdp_timeout": 12
+    },
+    "specification": {
+        "motor_type": "AC 230V / 15 rpm",
+        "full_travel_time_seconds": 12,
+        "max_load_kg": 20
+    },
+    "state": {
+        "position_percent": 0,
+        "status": "online",
+        "last_action": "STOPPED",
+        "last_updated": "2026-05-26 16:45:01"
+    },
+    "mqtt": {
+        "topic": "home/actuators/shutter/command"
+    }
+}

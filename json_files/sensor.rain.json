@@ -1,0 +1,28 @@
+{
+  "uuid": "rain-01",
+  "name": "Senzor za kisu",
+  "type": "home/sensors/rain",
+  "network": {
+    "port": 5003,
+    "ssdp_interval": 50,
+    "ssdp_timeout": 60
+  },
+  "specification": {
+    "unit": "mm/m2",
+    "min_value": 0.0,
+    "max_value": 100.0
+  },
+  "state": {
+    "value": 0.0,
+    "battery": 100,
+    "status": "online",
+    "last_updated": "2026-05-05 15:58:01"
+  },
+    "mqtt":{
+        "topic":"home/sensors/rain/value"
+  },
+    "values_range" :{
+        "max": 100,
+        "min": 0
+    }
+}

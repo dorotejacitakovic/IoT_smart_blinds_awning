@@ -1,0 +1,28 @@
+{
+  "uuid": "wind-01",
+  "name": "Senzor za vetar",
+  "type": "home/sensors/wind",
+  "network": {
+    "port": 5004,
+    "ssdp_interval": 6,
+    "ssdp_timeout": 12
+  },
+  "specification": {
+    "unit": "km/h",
+    "min_value": 0.0,
+    "max_value": 150.0
+  },
+  "state": {
+    "value": 12.4,
+    "battery": 95,
+    "status": "online",
+    "last_updated": "2026-05-05 15:58:01"
+  },
+  "mqtt":{
+      "topic":"home/sensors/wind/value"
+  },
+    "values_range" :{
+      "max": 35,
+      "min": 30
+  }
+}

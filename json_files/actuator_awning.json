@@ -1,0 +1,24 @@
+{
+    "uuid": "actuator-awning-01",
+    "type": "home/actuators/awning",
+    "name": "Aktuator tende",
+    "network": {
+        "port": 6002,
+        "ssdp_interval": 8,
+        "ssdp_timeout": 12
+    },
+    "specification": {
+        "motor_type": "DC 24V tubular",
+        "full_travel_time_seconds": 20,
+        "fabric_type": "Acrylic waterproof"
+    },
+    "state": {
+        "position_percent": 0,
+        "status": "online",
+        "last_action": "STOPPED",
+        "last_updated": "2026-05-26 17:08:11"
+    },
+    "mqtt": {
+        "topic": "home/actuators/awning/command"
+    }
+}

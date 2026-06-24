@@ -1,0 +1,28 @@
+{
+    "uuid": "light-01",
+    "type": "home/sensors/light",
+    "name": "Senzor osvetljenja",
+    "network": {
+    "port": 5002,
+    "ssdp_interval": 6,
+    "ssdp_timeout": 12
+    },
+    "specification": {
+        "sensor_range": "0-65535 lux"
+    },
+    "state": {
+        "value": 350,
+        "unit": "lux",
+        "is_dark": false,
+        "threshold_dark": 100,
+        "status": "online",
+        "battery":95
+    },
+    "mqtt":{
+        "topic":"home/sensors/light/value"
+    },
+    "values_range" :{
+        "max": 6,
+        "min": 5
+    }
+}
